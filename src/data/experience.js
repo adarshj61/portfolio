@@ -3,7 +3,7 @@ export const experiences = [
     id: 1,
     role: "Full Stack Developer Intern",
     company: "ThinkBuild",
-    logo: "ThinkBuild-Logo.png",
+    logo: "ThinkBuild-Logo.webp",
     domain: "Web Development",
     period: "2026 — Present",
     location: "India · Internship",
@@ -19,7 +19,7 @@ export const experiences = [
         number: "01",
         name: "ThinkBuild Website",
         domain: "thinkbuild.in",
-        image: "thinkbuild-preview.jpg",
+        image: "thinkbuild-preview.webp",
         type: "Company Website · Restructuring",
         description:
           "Restructured the company website using React and Tailwind CSS, improving UI consistency, responsiveness, and functionality across interactive elements.",
@@ -31,7 +31,7 @@ export const experiences = [
         number: "02",
         name: "Pixuraa",
         domain: "pixuraa.com",
-        image: "pixuraa-preview.jpg",
+        image: "pixuraa-preview.webp",
         type: "Digital Marketing Agency",
         description:
           "Developed a digital marketing website using Next.js and GSAP, implementing smooth animations and engaging UI interactions.",
@@ -43,7 +43,7 @@ export const experiences = [
         number: "03",
         name: "BluePearl Nexa",
         domain: "bluepearlnexa.com",
-        image: "bluepearl-preview.jpg",
+        image: "bluepearl-preview.webp",
         type: "Web Development Company",
         description:
           "Developed a website for a web development company using React and Tailwind CSS with responsive layouts and modern UI components.",

@@ -8,7 +8,7 @@ const INVOLVEMENTS = [
     title: "NASA Space Apps Challenge Participant",
     description:
       "Participated in time-constrained team sprints, collaborating with peers to design, architect, and deliver functional full-stack web prototypes.",
-    image: "/inv-nasa.jpg",
+    image: "/inv-nasa.webp",
     imageFit: "contain",
     imagePos: "center center",
   },
@@ -18,7 +18,7 @@ const INVOLVEMENTS = [
     title: "Technical Event Volunteer",
     description:
       "Engaged in campus technical symposiums, coding competitions, and peer problem-solving sessions centered on software engineering.",
-    image: "/inv-engineer.jpg",
+    image: "/inv-engineer.webp",
     imageFit: "cover",
     imagePos: "center 72%",
   },
@@ -28,7 +28,7 @@ const INVOLVEMENTS = [
     title: "Hands-on Workshop Participant",
     description:
       "Actively attended hands-on technical workshops exploring modern web development stacks, developer tooling, and API architectures.",
-    image: "/inv-workshop.jpg",
+    image: "/inv-workshop.webp",
     imageFit: "cover",
     imagePos: "center center",
   },
@@ -38,7 +38,7 @@ const INVOLVEMENTS = [
     title: "Training & Placement Cell",
     description:
       "Actively contributed to the Training & Placement Cell by supporting student activities, coordinating placement-related initiatives, and helping peers with relevant information and guidance.",
-    image: "/inv-tnp.jpg",
+    image: "/inv-tnp.webp",
     imageFit: "cover",
     imagePos: "center 42%",
   },

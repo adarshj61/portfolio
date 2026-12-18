@@ -21,7 +21,7 @@ export const DEFAULT_SEO = {
   author: PROFILE.name,
   locale: "en_US",
   type: "website",
-  image: `${SITE_URL}/profile.png`,
+  image: `${SITE_URL}/profile.webp`,
   imageAlt: "Adarsh Jaiswal — Full-Stack Web Developer",
   twitterCard: "summary_large_image",
   twitterCreator: "@adarshj61",

@@ -108,9 +108,10 @@ export default function Hero() {
       {/* Real Profile Cutout */}
       <div className="pic">
         <img
-          src="/profile.png?v=2"
+          src="/profile.webp"
           alt={PROFILE.name}
           loading="eager"
+          fetchPriority="high"
           onError={(e) => {
             e.currentTarget.style.display = "none";
           }}
