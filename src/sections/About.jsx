@@ -1,119 +1,115 @@
-import SectionHeading from "../components/SectionHeading";
+import SplitHeading from "../components/SplitHeading";
 import { PROFILE } from "../data/profile";
 
+const PILLARS = [
+  {
+    num: "01",
+    title: "Curious by nature.",
+    description:
+      "Constantly diving into the under-the-hood workings of modern web technologies, protocols, and developer ecosystems.",
+  },
+  {
+    num: "02",
+    title: "Focused on growth.",
+    description:
+      "Iterating daily through coding challenges, clean system architecture, and practical engineering concepts.",
+  },
+  {
+    num: "03",
+    title: "Always building.",
+    description:
+      "Translating conceptual designs into working prototypes and full-stack products that solve actual needs.",
+  },
+];
+
+const FOCUS_AREAS = [
+  "Modern Web Development",
+  "Full-Stack Apps",
+  "RESTful APIs",
+  "Databases & MongoDB",
+  "AI & LLM Integrations",
+  "DSA & Problem Solving",
+  "Cloud Deployments",
+  "Continuous Learning",
+];
+
 export default function About() {
-  const pillars = [
-    {
-      title: "Curious by nature.",
-      description:
-        "Constantly diving into under-the-hood workings of modern web technologies, protocols, and developer ecosystems.",
-    },
-    {
-      title: "Focused on growth.",
-      description:
-        "Iterating daily through coding challenges, clean system architecture, and practical engineering concepts.",
-    },
-    {
-      title: "Always building.",
-      description:
-        "Translating conceptual designs into working prototypes and full-stack software products that solve actual needs.",
-    },
-  ];
-
-  const focusAreas = [
-    "Modern Web Development",
-    "Full-Stack Applications",
-    "RESTful APIs",
-    "Database Management",
-    "AI & LLM Integrations",
-    "Data Structures & Problem Solving",
-    "Cloud Deployments",
-    "Continuous Learning",
-  ];
-
   return (
-    <section
-      id="about"
-      className="scroll-mt-20 border-t border-[#E5E5E5] py-16 md:py-20 dark:border-white/10"
-    >
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        <SectionHeading
-          label="About"
-          title="A developer who likes to build."
-          description={PROFILE.aboutDescription}
-        />
+    <section className="sec" id="about">
+      <div className="two">
+        {/* Left Column: Heading, Lead paragraph & Story */}
+        <div>
+          <SplitHeading
+            eyebrow="The Story"
+            lines={["Curious by nature.", "Always building."]}
+          />
 
-        <div className="grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
-          {/* LEFT COLUMN: PILLARS */}
-          <div className="flex flex-col justify-between space-y-6">
-            <div className="space-y-4">
-              {pillars.map((pillar) => (
-                <div
-                  key={pillar.title}
-                  className="rounded-xl border border-[#E5E5E5] bg-white p-6 transition-all duration-200 dark:border-white/10 dark:bg-white/[0.02]"
-                >
-                  <h3 className="text-base font-bold text-[#111111] dark:text-[#F5F5F5]">
-                    {pillar.title}
-                  </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-[#6B6B6B] sm:text-sm dark:text-[#A3A3A3]">
-                    {pillar.description}
-                  </p>
-                </div>
-              ))}
-            </div>
+          <p className="lead rv" style={{ "--dl": "0.1s" }}>
+            I'm a Computer Science Engineering student and full-stack developer based in {PROFILE.location}. I turn abstract requirements into fast, intuitive web apps — React and Tailwind on the front, Node.js, Express, and MongoDB on the back — and explore AI integrations that genuinely improve user workflows.
+          </p>
 
-            {/* Quick Stat / Context Pill */}
-            <div className="rounded-xl border border-[#E5E5E5] bg-white/50 p-6 dark:border-white/10 dark:bg-white/[0.01]">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-neutral-400 dark:text-neutral-500">
-                Current Academic Focus
-              </p>
-              <p className="mt-1 text-sm font-semibold text-[#111111] dark:text-[#F5F5F5]">
-                {PROFILE.degree}
-              </p>
-              <p className="text-xs text-[#6B6B6B] dark:text-[#A3A3A3]">
-                {PROFILE.university}
-              </p>
+          <p className="body mut rv" style={{ marginTop: "1.5rem", "--dl": "0.18s", maxWidth: "48ch" }}>
+            From crafting responsive interfaces to engineering backend micro-services and connecting real-world APIs, I enjoy the entire lifecycle of software creation. When I'm not writing production code, I'm sharpening my problem-solving skills in Data Structures & Algorithms and experimenting with new tech.
+          </p>
+
+          {/* Academic badge card */}
+          <div
+            className="card rv"
+            style={{ marginTop: "2.5rem", padding: "1.75rem", "--dl": "0.24s" }}
+          >
+            <span className="tag">Academic Focus · Pursuing</span>
+            <h3 className="t3" style={{ fontSize: "1.35rem", marginTop: "0.5rem" }}>
+              {PROFILE.degree}
+            </h3>
+            <p className="mut" style={{ marginTop: "0.25rem", fontSize: "0.95rem" }}>
+              {PROFILE.university}
+            </p>
+            <div style={{ marginTop: "0.85rem" }}>
+              <span
+                style={{
+                  fontSize: "0.8125rem",
+                  fontWeight: 600,
+                  color: "var(--acc)",
+                  background: "color-mix(in srgb, var(--acc) 12%, transparent)",
+                  padding: "0.25rem 0.65rem",
+                  borderRadius: "0.375rem",
+                }}
+              >
+                CGPA: {PROFILE.cgpa}
+              </span>
             </div>
           </div>
+        </div>
 
-          {/* RIGHT COLUMN: EDITORIAL STORY & INTERESTS */}
-          <div className="flex flex-col justify-between">
-            <div className="space-y-5 text-[15px] leading-relaxed text-[#6B6B6B] dark:text-[#A3A3A3]">
-              <p>
-                I am a Computer Science Engineering student and passionate
-                full-stack web developer based in {PROFILE.location}. My work
-                centers on turning abstract requirements into robust,
-                user-friendly web applications that feel fast and intuitive.
-              </p>
-              <p>
-                From architecting responsive frontends with React and Tailwind
-                CSS to engineering backend services with Node.js, Express, and
-                MongoDB, I enjoy the complete lifecycle of product creation. I
-                actively explore integrating AI models to provide intelligent,
-                real-time features that meaningfully enhance user workflows.
-              </p>
-              <p>
-                When not coding project features, I spend time strengthening my
-                foundation in Data Structures & Algorithms, exploring new tools,
-                and collaborating on open-ended problems.
-              </p>
-            </div>
+        {/* Right Column: Numbered Pillars & Chips */}
+        <div>
+          <ul className="pl">
+            {PILLARS.map((pillar, idx) => (
+              <li
+                key={pillar.num}
+                className="rv"
+                style={{ "--dl": `${idx * 0.1}s` }}
+              >
+                <b className="n">{pillar.num}</b>
+                <div>
+                  <h3>{pillar.title}</h3>
+                  <p>{pillar.description}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
 
-            {/* Focus areas tags */}
-            <div className="mt-8 pt-8 border-t border-[#E5E5E5] dark:border-white/10">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#111111] dark:text-[#F5F5F5] mb-4">
-                Key Interests & Disciplines
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {focusAreas.map((area) => (
-                  <span
-                    key={area}
-                    className="inline-flex items-center rounded-lg border border-[#E5E5E5] bg-white px-3 py-1.5 text-xs font-medium text-[#111111] transition-colors dark:border-white/10 dark:bg-white/[0.03] dark:text-[#F5F5F5]"
-                  >
-                    {area}
-                  </span>
-                ))}
-              </div>
+          <div style={{ marginTop: "2.5rem" }}>
+            <span
+              className="sm"
+              style={{ display: "block", marginBottom: "1rem" }}
+            >
+              Key Disciplines & Core Stack
+            </span>
+            <div className="chips rv" style={{ "--dl": "0.3s" }}>
+              {FOCUS_AREAS.map((area) => (
+                <span key={area}>{area}</span>
+              ))}
             </div>
           </div>
         </div>
