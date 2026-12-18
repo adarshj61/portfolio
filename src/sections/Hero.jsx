@@ -108,7 +108,7 @@ export default function Hero() {
       {/* Real Profile Cutout */}
       <div className="pic">
         <img
-          src="/profile.PNG?v=2"
+          src="/profile.png?v=2"
           alt={PROFILE.name}
           loading="eager"
           onError={(e) => {

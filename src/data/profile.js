@@ -17,7 +17,6 @@ export const PROFILE = {
   cgpa: "8.0 / 10",
   location: "Nashik",
   availability: "Open to opportunities",
-
   email: "aj941545@gmail.com",
   emailUrl: "mailto:aj941545@gmail.com",
 
